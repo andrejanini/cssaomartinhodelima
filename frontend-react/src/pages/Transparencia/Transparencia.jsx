@@ -23,15 +23,17 @@ import termoFomento1102026 from '../../assets/documents/TermoFomento_110_2026.pd
 import termoCienciaRepasses from '../../assets/documents/TermoCienciaNotificacaoRepasses_2026.pdf';
 import balancoPatrimonial2025 from '../../assets/documents/BalancoPatrimonial_2025.pdf';
 import balancoPatrimonial2024 from '../../assets/documents/BalancoPatrimonial_2024.pdf';
+import repassesNov2026 from '../../assets/documents/RepassesTerceiroSetorNovembro2026.pdf';
 import repassesOut2026 from '../../assets/documents/RepassesTerceiroSetorOutubro2026.pdf';
 import repassesSet2026 from '../../assets/documents/RepassesTerceiroSetorSetembro2026.pdf';
 import repassesAgo2026 from '../../assets/documents/RepassesTerceiroSetorAgosto2026.pdf';
 import repassesJul2026 from '../../assets/documents/RepassesTerceiroSetorJulho2026.pdf';
 import repassesJun2026 from '../../assets/documents/RepassesTerceiroSetorJunho2026.pdf';
 import repassesMai2026 from '../../assets/documents/RepassesTerceiroSetorMaio2026.pdf';
-import despesasAgo2026 from '../../assets/documents/DemonstrativoDespesasAgosto2026.pdf';
-import despesasSet2026 from '../../assets/documents/DemonstrativoDespesasSetembro2026.pdf';
+import despesasNov2026 from '../../assets/documents/DemonstrativoDespesasNovembro2026.pdf';
 import despesasOut2026 from '../../assets/documents/DemonstrativoDespesasOutubro2026.pdf';
+import despesasSet2026 from '../../assets/documents/DemonstrativoDespesasSetembro2026.pdf';
+import despesasAgo2026 from '../../assets/documents/DemonstrativoDespesasAgosto2026.pdf';
 import despesasJul2026 from '../../assets/documents/DemonstrativoDespesasJulho2026.pdf';
 import despesasJun2026 from '../../assets/documents/DemonstrativoDespesasJunho2026.pdf';
 import despesasMai2026 from '../../assets/documents/DemonstrativoDespesasMaio2026.pdf';
@@ -135,6 +137,12 @@ const Transparencia = () => {
         {
           title: 'Repasses ao Terceiro Setor',
           description: 'Detalhamento de valores repassados.',
+          file: repassesNov2026,
+          year: 'Novembro/2026'
+        },
+        {
+          title: 'Repasses ao Terceiro Setor',
+          description: 'Detalhamento de valores repassados.',
           file: repassesOut2026,
           year: 'Outubro/2026'
         },
@@ -167,6 +175,12 @@ const Transparencia = () => {
           description: 'Detalhamento de valores repassados.',
           file: repassesMai2026,
           year: 'Maio/2026'
+        },
+        {
+          title: 'Demonstrativo de Despesas',
+          description: 'Detalhamento de despesas realizadas.',
+          file: despesasNov2026,
+          year: 'Novembro/2026'
         },
         {
           title: 'Demonstrativo de Despesas',
